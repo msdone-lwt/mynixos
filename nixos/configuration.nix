@@ -382,6 +382,11 @@ in
     # };
   };
 
+  nixpkgs.config.permittedInsecurePackages = [
+    "pnpm-10.29.2"
+    "electron-40.10.5"
+  ];
+
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
   # programs.mtr.enable = true;

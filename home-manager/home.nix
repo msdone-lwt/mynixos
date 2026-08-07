@@ -97,7 +97,7 @@
       # clash-verge-rev
       mpv
       cpu-x
-      wechat
+      # wechat
       sparkle
       new-folo
       hardinfo2
