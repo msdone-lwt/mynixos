@@ -29,6 +29,7 @@
     ./mcp.nix
     ./dms-shell.nix
     ./niri.nix
+    ./rclone.nix
   ];
 
   home = {
@@ -45,6 +46,7 @@
       lazygit
       tldr
       sops
+      ffmpeg
       # 硬件监控工具包
       lm_sensors # 通过 sudo sensors-detect 使用, 可以查找出 nct6683 等内核驱动
       fastfetch
@@ -97,7 +99,7 @@
       # clash-verge-rev
       mpv
       cpu-x
-      # wechat
+      wechat
       sparkle
       new-folo
       hardinfo2

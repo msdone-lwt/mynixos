@@ -376,6 +376,14 @@ in
       owner = "msdone";
       mode = "0400";
     };
+    secrets."rclone-crypt-password" = {
+      owner = "msdone";
+      mode = "0400";
+    };
+    secrets."rclone-crypt-salt" = {
+      owner = "msdone";
+      mode = "0400";
+    };
     # secrets."xxx" = {
     #   owner = "msdone";
     #   mode = "0400";
